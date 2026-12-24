@@ -1,0 +1,41 @@
+# Selene: Mare Basalt & Moonlit Anorthosite (Earth's Moon).
+# Cool lunar mare basalt graphite surfaces, regolith alabaster foregrounds,
+# moonlit anorthosite periwinkle-steel accents, and lunar eclipse, Apollo-foil,
+# and highland-olivine ANSI highlights.
+
+mode = "dark"
+
+accent = "#a4bce0"
+selection = "#283242"
+muted = "#8e98a8"
+
+splash_background = "#0b0d10"
+splash_foreground = "#eaedf2"
+splash_accent = "#a4bce0"
+splash_error = "#d9847e"
+
+background = "#121418"
+dark_background = "#171a20"
+darker_background = "#0b0d10"
+lighter_background = "#21262e"
+
+foreground = "#eaedf2"
+dark_foreground = "#798394"
+light_foreground = "#cfd6e0"
+bright_foreground = "#f4f6fa"
+
+red = "#d9847e"
+yellow = "#ddc48a"
+orange = "#cfa080"
+green = "#96bfa4"
+cyan = "#86b8c9"
+blue = "#9eb8dc"
+magenta = "#b4a4cc"
+brown = "#a89584"
+
+bright_red = "#e89c96"
+bright_yellow = "#ead6a6"
+bright_green = "#aed4bb"
+bright_cyan = "#9fcfdf"
+bright_blue = "#b8cef0"
+bright_magenta = "#c9bce0"
